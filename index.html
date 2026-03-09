@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Braghini Torre Advogados | Especialistas em Direito Previdenciário</title>
+  <meta name="description" content="Escritório especializado exclusivamente em Direito Previdenciário há mais de 10 anos. Aposentadorias, revisões, planejamento previdenciário e benefícios por incapacidade. Atendimento em São Paulo e remotamente. Dr. Augusto Braghini Torre, OAB/SP 322968.">
+  <meta name="robots" content="index, follow">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Braghini Torre Advogados | Direito Previdenciário">
+  <meta property="og:description" content="Especialistas em Direito Previdenciário com mais de 10 anos de atuação. Aposentadorias, revisões e planejamento previdenciário.">
+  <meta property="og:type" content="website">
+  <!-- EDIT: og:url e og:image quando disponível -->
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- ============================================================
+     SVG SPRITE — WhatsApp icon
+     ============================================================ -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="icon-wa" viewBox="0 0 24 24" fill="currentColor">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </symbol>
+</svg>
+
+
+<!-- ============================================================
+     HEADER
+     ============================================================ -->
+<header id="site-header" role="banner">
+  <div class="container">
+    <div class="header-inner">
+
+      <!-- Logo -->
+      <a href="#hero" class="logo" aria-label="Braghini Torre Advogados — Voltar ao início">
+        <span class="logo-name">Braghini Torre</span>
+        <span class="logo-tagline">Advogados · Direito Previdenciário</span>
+      </a>
+
+      <!-- Desktop nav -->
+      <nav aria-label="Menu principal">
+        <div class="header-nav">
+          <a href="#areas">Áreas de Atuação</a>
+          <a href="#planejamento">Planejamento</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#avaliacoes">Avaliações</a>
+          <a href="#contato">Contato</a>
+        </div>
+      </nav>
+
+      <!-- CTA + hamburger -->
+      <div style="display:flex;align-items:center;gap:1rem;">
+        <!-- EDIT: Link WhatsApp abaixo -->
+        <a href="https://wa.me/5511948450006?text=Ol%C3%A1%2C%20vim%20pela%20landing%20page%20e%20gostaria%20de%20uma%20avalia%C3%A7%C3%A3o%20do%20meu%20caso%20previdenci%C3%A1rio."
+           class="btn-wa btn-wa-sm header-wa-btn"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Agendar consulta via WhatsApp">
+          <svg aria-hidden="true"><use href="#icon-wa"/></svg>
+          Consulta no WhatsApp
+        </a>
+
+        <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Navigation -->
+<nav class="mobile-nav" id="mobile-nav" aria-label="Menu mobile" aria-hidden="true">
+  <a href="#areas"        class="mobile-nav-link">Áreas de Atuação</a>
+  <a href="#planejamento" class="mobile-nav-link">Planejamento</a>
+  <a href="#sobre"        class="mobile-nav-link">Sobre</a>
+  <a href="#avaliacoes"   class="mobile-nav-link">Avaliações</a>
+  <a href="#contato"      class="mobile-nav-link">Contato</a>
+  <!-- EDIT: Link WhatsApp abaixo -->
+  <a href="https://wa.me/5511948450006?text=Ol%C3%A1%2C%20vim%20pela%20landing%20page%20e%20gostaria%20de%20uma%20avalia%C3%A7%C3%A3o%20do%20meu%20caso%20previdenci%C3%A1rio."
+     class="btn-wa mobile-wa-btn"
+     target="_blank" rel="noopener noreferrer">
+    <svg aria-hidden="true"><use href="#icon-wa"/></svg>
+    Agendar consulta no WhatsApp
+  </a>
+</nav>
+
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section id="hero" aria-label="Apresentação do escritório">
+  <div class="hero-bg"    aria-hidden="true"></div>
+  <div class="hero-grid"  aria-hidden="true"></div>
+  <div class="hero-lines" aria-hidden="true"></div>
+
+  <div class="container">
+    <div class="hero-content">
+
+      <div class="hero-eyebrow">Escritório especializado</div>
+
+      <h1 class="hero-h1">
+        <span class="underlined">Especialistas</span> em<br>
+        <em>Direito Previdenciário</em>
+      </h1>
+
+      <p class="hero-sub">
+        Atuação exclusiva em aposentadorias, benefícios por incapacidade,
+        revisões e planejamento previdenciário.
+      </p>
+
+      <ul class="hero-bullets" aria-label="Diferenciais do escritório">
+        <li class="hero-bullet">
+          <span class="hero-bullet-dot" aria-hidden="true"></span>
+          Mais de 10 anos de atuação exclusiva em Previdência Social
+        </li>
+        <li class="hero-bullet">
+          <span class="hero-bullet-dot" aria-hidden="true"></span>
+          Atendimento técnico, estratégico e personalizado para cada caso
+        </li>
+        <li class="hero-bullet">
+          <span class="hero-bullet-dot" aria-hidden="true"></span>
+          Atuação nas esferas administrativa e judicial
+        </li>
+      </ul>
+
+      <div class="hero-cta">
+        <!-- EDIT: Link WhatsApp abaixo -->
+        <a href="https://wa.me/5511948450006?text=Ol%C3%A1%2C%20vim%20pela%20landing%20page%20e%20gostaria%20de%20uma%20avalia%C3%A7%C3%A3o%20do%20meu%20caso%20previdenci%C3%A1rio."
+           class="btn-wa btn-wa-lg"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Agendar consulta no WhatsApp — (11) 94845-0006">
+          <svg aria-hidden="true"><use href="#icon-wa"/></svg>
+          Agendar consulta no WhatsApp
+        </a>
+        <p class="hero-note">Atendimento técnico e orientação inicial do seu caso.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="scroll-cue" aria-hidden="true">
+    <div class="scroll-cue-line"></div>
+    <span>Saiba mais</span>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     TRUST BAR
+     ============================================================ -->
+<div class="trust-bar" role="region" aria-label="Credenciais e diferenciais">
+  <div class="container">
+    <div class="trust-bar-inner">
+
+      <div class="trust-item" data-reveal>
+        <div class="trust-item-icon" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+        </div>
+        <div class="trust-item-text">
+          <strong>+10 anos</strong>
+          <span>de atuação</span>
+        </div>
+      </div>
+
+      <div class="trust-sep" aria-hidden="true"></div>
+
+      <div class="trust-item" data-reveal data-reveal-delay="1">
+        <div class="trust-item-icon" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+        </div>
+        <div class="trust-item-text">
+          <strong>Exclusivo</strong>
+          <span>Direito Previdenciário</span>
+        </div>
+      </div>
+
+      <div class="trust-sep" aria-hidden="true"></div>
+
+      <div class="trust-item" data-reveal data-reveal-delay="2">
+        <div class="trust-item-icon" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M12 6v6l4 2"/>
+          </svg>
+        </div>
+        <div class="trust-item-text">
+          <strong>OAB/SP</strong>
+          <span>322968</span>
+        </div>
+      </div>
+
+      <div class="trust-sep" aria-hidden="true"></div>
+
+      <div class="trust-item" data-reveal data-reveal-delay="3">
+        <div class="trust-item-icon" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+            <line x1="8" y1="21" x2="16" y2="21"/>
+            <line x1="12" y1="17" x2="12" y2="21"/>
+          </svg>
+        </div>
+        <div class="trust-item-text">
+          <strong>Adm + Judicial</strong>
+          <span>todas as esferas</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<!-- ============================================================
+     ÁREAS DE ATUAÇÃO
+     ============================================================ -->
+<section id="areas" class="section-pad" aria-label="Áreas de atuação">
+  <div class="container">
+
+    <div class="section-head centered" data-reveal>
+      <div class="label">Serviços</div>
+      <h2>Áreas de Atuação</h2>
+      <p>Atendimento especializado nas principais demandas do Direito Previdenciário, com análise técnica e individualizada de cada caso.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <article class="service-card" data-reveal>
+        <div class="service-num" aria-hidden="true">01</div>
+        <h3>Aposentadoria por Idade</h3>
+        <p>Análise das condições de acesso ao benefício, carência necessária e documentação para requerimento administrativo ou judicial junto ao INSS.</p>
+      </article>
+
+      <article class="service-card" data-reveal data-reveal-delay="1">
+        <div class="service-num" aria-hidden="true">02</div>
+        <h3>Aposentadoria Especial</h3>
+        <p>Reconhecimento e comprovação de atividade exercida em condições especiais de exposição a agentes nocivos à saúde ou à integridade física.</p>
+      </article>
+
+      <article class="service-card" data-reveal data-reveal-delay="2">
+        <div class="service-num" aria-hidden="true">03</div>
+        <h3>Regras de Transição</h3>
+        <p>Aposentadoria por Tempo de Contribuição: análise detalhada de todas as regras de transição instituídas pela Reforma da Previdência (EC 103/2019).</p>
+      </article>
+
+      <article class="service-card" data-reveal>
+        <div class="service-num" aria-hidden="true">04</div>
+        <h3>Aposentadoria por Incapacidade · Auxílio por Incapacidade</h3>
+        <p>Acompanhamento de perícias médicas, recursos administrativos e ações judiciais para garantia de benefícios decorrentes de incapacidade laborativa.</p>
+      </article>
+
+      <article class="service-card" data-reveal data-reveal-delay="1">
+        <div class="service-num" aria-hidden="true">05</div>
+        <h3>Aposentadoria da Pessoa com Deficiência (PCD)</h3>
+        <p>Avaliação dos graus de deficiência e encaminhamento para concessão de aposentadoria com requisitos diferenciados previstos em lei.</p>
+      </article>
+
+      <article class="service-card" data-reveal data-reveal-delay="2">
+        <div class="service-num" aria-hidden="true">06</div>
+        <h3>Revisão de Aposentadoria</h3>
+        <p>Identificação de possíveis incorreções no cálculo do benefício concedido e orientação para pedidos de revisão administrativos ou judiciais.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     PLANEJAMENTO PREVIDENCIÁRIO (DESTAQUE)
+     ============================================================ -->
+<section id="planejamento" class="section-pad" aria-label="Planejamento Previdenciário">
+  <div class="container">
+    <div class="plan-grid">
+
+      <!-- Conteúdo -->
+      <div class="plan-content" data-reveal>
+        <div class="label">Produto principal</div>
+        <h2>Planejamento<br><em>Previdenciário</em></h2>
+        <p class="plan-microcopy">
+          Estratégia para sua melhor aposentadoria: clareza, simulação e segurança jurídica. Entenda hoje qual é a regra mais vantajosa para o seu perfil — antes de tomar qualquer decisão.
+        </p>
+
+        <ul class="plan-bullets" aria-label="O que está incluso no planejamento previdenciário">
+          <li class="plan-bullet-item">
+            <span class="plan-bullet-check" aria-hidden="true"></span>
+            Análise completa do tempo de contribuição
+          </li>
+          <li class="plan-bullet-item">
+            <span class="plan-bullet-check" aria-hidden="true"></span>
+            Estudo das regras de transição da Reforma da Previdência (EC 103/2019)
+          </li>
+          <li class="plan-bullet-item">
+            <span class="plan-bullet-check" aria-hidden="true"></span>
+            Simulação de cenários e valores estimados de benefício
+          </li>
+          <li class="plan-bullet-item">
+            <span class="plan-bullet-check" aria-hidden="true"></span>
+            Identificação da regra mais vantajosa para seu caso
+          </li>
+          <li class="plan-bullet-item">
+            <span class="plan-bullet-check" aria-hidden="true"></span>
+            Relatório técnico com estratégia personalizada
+          </li>
+        </ul>
+
+        <!-- EDIT: Link WhatsApp abaixo -->
+        <a href="https://wa.me/5511948450006?text=Ol%C3%A1%2C%20vim%20pela%20landing%20page%20e%20gostaria%20de%20uma%20avalia%C3%A7%C3%A3o%20do%20meu%20caso%20previdenci%C3%A1rio."
+           class="btn-wa"
+           target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true"><use href="#icon-wa"/></svg>
+          Falar sobre Planejamento Previdenciário
+        </a>
+      </div>
+
+      <!-- Card visual -->
+      <div class="plan-visual" data-reveal data-reveal-delay="2">
+        <div class="plan-card">
+          <div class="plan-card-badge">Serviço em destaque</div>
+          <div class="plan-card-label">O que você receberá</div>
+          <div class="plan-card-title">Relatório Técnico<br>Personalizado</div>
+
+          <div class="plan-steps">
+            <div class="plan-step">
+              <span class="plan-step-n" aria-hidden="true">I</span>
+              <p class="plan-step-t">Levantamento completo do histórico contributivo via CNIS atualizado</p>
+            </div>
+            <div class="plan-step">
+              <span class="plan-step-n" aria-hidden="true">II</span>
+              <p class="plan-step-t">Comparativo entre todas as regras de transição aplicáveis ao seu perfil</p>
+            </div>
+            <div class="plan-step">
+              <span class="plan-step-n" aria-hidden="true">III</span>
+              <p class="plan-step-t">Projeção do valor estimado do benefício em cada cenário possível</p>
+            </div>
+            <div class="plan-step">
+              <span class="plan-step-n" aria-hidden="true">IV</span>
+              <p class="plan-step-t">Recomendação técnica fundamentada com estratégia para a aposentadoria mais vantajosa</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     COMO FUNCIONA
+     ============================================================ -->
+<section id="como-funciona" class="section-pad" aria-label="Como funciona o atendimento">
+  <div class="container">
+
+    <div class="section-head centered" data-reveal>
+      <div class="label">Processo</div>
+      <h2>Como funciona</h2>
+      <p>Atendimento objetivo e sem burocracia. Do primeiro contato à orientação técnica do seu caso.</p>
+    </div>
+
+    <div class="steps-row">
+
+      <div class="step" data-reveal>
+        <div class="step-n" aria-hidden="true">01</div>
+        <div class="step-icon-ring" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          </svg>
+        </div>
+        <h3>Você chama no WhatsApp</h3>
+        <p>Entre em contato e apresente brevemente sua situação. Nossa equipe responderá com agilidade e atenção.</p>
+      </div>
+
+      <div class="step" data-reveal data-reveal-delay="2">
+        <div class="step-n" aria-hidden="true">02</div>
+        <div class="step-icon-ring" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </div>
+        <h3>Entendimento do caso</h3>
+        <p>Realizamos a análise inicial do seu perfil previdenciário e enviamos o checklist de documentos necessários para avaliação técnica.</p>
+      </div>
+
+      <div class="step" data-reveal data-reveal-delay="4">
+        <div class="step-n" aria-hidden="true">03</div>
+        <div class="step-icon-ring" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+        </div>
+        <h3>Orientação e próximos passos</h3>
+        <p>Com base na análise, apresentamos a melhor estratégia — via administrativa junto ao INSS ou judicial quando necessário.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     SOBRE
+     ============================================================ -->
+<section id="sobre" class="section-pad" aria-label="Sobre o escritório">
+  <div class="container">
+    <div class="sobre-grid">
+
+      <!-- Texto -->
+      <div class="sobre-content" data-reveal>
+        <div class="label">Sobre</div>
+        <h2>Quem somos</h2>
+
+        <p>
+          O escritório Braghini Torre Advogados é especializado exclusivamente em Direito Previdenciário, com mais de 10 anos de atuação dedicada à defesa dos direitos de segurados, aposentados e beneficiários junto ao INSS e à Justiça Federal.
+        </p>
+        <p>
+          Nossa atuação é focada, técnica e estratégica. Não trabalhamos com generalidades: cada caso é analisado em profundidade, considerando o histórico contributivo individual, as regras aplicáveis e a melhor via de encaminhamento — administrativa ou judicial.
+        </p>
+        <p>
+          Além da atuação contenciosa e consultiva, produzimos conteúdo educativo em vídeo e publicações para orientar segurados sobre seus direitos previdenciários. Acreditamos que a informação de qualidade é parte essencial de qualquer estratégia jurídica.
+        </p>
+
+        <div class="sobre-feats">
+          <div class="sobre-feat"><span class="sobre-feat-line" aria-hidden="true"></span>Atuação exclusiva em Direito Previdenciário</div>
+          <div class="sobre-feat"><span class="sobre-feat-line" aria-hidden="true"></span>Atendimento presencial em São Paulo e remoto em todo o Brasil</div>
+          <div class="sobre-feat"><span class="sobre-feat-line" aria-hidden="true"></span>Produção de conteúdo educativo (YouTube e redes sociais)</div>
+          <div class="sobre-feat"><span class="sobre-feat-line" aria-hidden="true"></span>Análise técnica e personalizada de cada caso</div>
+        </div>
+      </div>
+
+      <!-- Card advogado -->
+      <div class="lawyer-card" data-reveal data-reveal-delay="2">
+
+        <!-- FOTO: arquivo "foto-dr-augusto.jpg" na mesma pasta do HTML -->
+        <img src="foto-dr-augusto.jpg"
+             alt="Dr. Augusto Donizete Braghini Torre — Advogado especialista em Direito Previdenciário"
+             class="lawyer-photo"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <!-- Fallback se a foto não carregar -->
+        <div class="photo-wrap" style="display:none;" aria-hidden="true">
+          <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+            <circle cx="12" cy="7" r="4"/>
+          </svg>
+          <span>foto-dr-augusto.jpg</span>
+        </div>
+
+        <div class="lawyer-name">Dr. Augusto Donizete<br>Braghini Torre</div>
+        <div class="lawyer-oab">OAB/SP 322968 · Advogado especialista em Direito Previdenciário</div>
+
+        <div class="lawyer-tags">
+          <span class="tag">Atuação Administrativa</span>
+          <span class="tag">Atuação Judicial</span>
+          <span class="tag">+10 anos</span>
+          <span class="tag">Conteúdo Educativo</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     AVALIAÇÕES
+     ============================================================ -->
+<section id="avaliacoes" class="section-pad" aria-label="Avaliações de clientes">
+  <div class="container">
+
+    <div class="section-head centered" data-reveal>
+      <div class="label">Prova Social</div>
+      <h2>O que dizem nossos clientes</h2>
+      <p>Avaliações reais de clientes no Google. Mais de 668 pessoas que confiaram em nossa orientação previdenciária.</p>
+    </div>
+
+    <!-- Badge Google Meu Negócio -->
+    <div style="display:flex;justify-content:center;margin-bottom:3rem;" data-reveal>
+      <a href="https://share.google/K7RK81LLf3rPiMkcC"
+         target="_blank" rel="noopener noreferrer"
+         class="google-badge"
+         aria-label="Ver todas as avaliações no Google — 4,9 estrelas · 668 avaliações">
+        <!-- Logo Google -->
+        <div class="google-logo" aria-label="Google">
+          <span class="google-logo-g">G</span><span class="google-logo-o1">o</span><span class="google-logo-o2">o</span><span class="google-logo-g2">g</span><span class="google-logo-l">l</span><span class="google-logo-e">e</span>
+        </div>
+        <div class="google-badge-sep" aria-hidden="true"></div>
+        <div class="google-badge-info">
+          <strong>4,9</strong>
+          <div class="google-badge-stars" aria-label="4,9 estrelas">
+            <span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span>
+          </div>
+          <div class="google-badge-count">668 avaliações no Google</div>
+        </div>
+      </a>
+    </div>
+
+    <div class="reviews-grid">
+
+      <!-- Review 1: Samuel Vianei Simoni — Google -->
+      <article class="review-card" data-reveal>
+        <div class="quote-icon" aria-hidden="true">"</div>
+        <p class="review-text">
+          Tive uma excelente experiência com o escritório Braghini Torre Advogados, especialmente com o atendimento do Dr. Augusto, que realizou meu planejamento previdenciário com extrema competência. O trabalho foi muito bem estruturado, detalhado e personalizado, demonstrando profundo conhecimento técnico e atenção aos detalhes.
+        </p>
+        <div class="review-author">
+          <div class="review-avatar" aria-hidden="true">S</div>
+          <div>
+            <div class="review-name">Samuel Vianei Simoni</div>
+            <div class="stars" aria-label="5 estrelas">
+              <span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span>
+            </div>
+            <div class="review-date">4 meses atrás · Google</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Review 2: Silvania Carvalho — Google -->
+      <article class="review-card" data-reveal data-reveal-delay="1">
+        <div class="quote-icon" aria-hidden="true">"</div>
+        <p class="review-text">
+          O Dr. Augusto foi muito atencioso em meu primeiro atendimento, senti muita confiança em seu trabalho e conhecimentos técnicos, com certeza um especialista do assunto. Obrigada, Doutor.
+        </p>
+        <div class="review-author">
+          <div class="review-avatar" aria-hidden="true">S</div>
+          <div>
+            <div class="review-name">Silvania Carvalho</div>
+            <div class="stars" aria-label="5 estrelas">
+              <span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span>
+            </div>
+            <div class="review-date">5 meses atrás · Google</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Review 3: Rosângela GM — Google -->
+      <article class="review-card" data-reveal data-reveal-delay="2">
+        <div class="quote-icon" aria-hidden="true">"</div>
+        <p class="review-text">
+          Só tenho a agradecer ao Dr Augusto e sua equipe. Sempre fui muito bem auxiliada por ele e pelos colaboradores. Quero deixar registrado aqui, minha GRATIDÃO eterna ao Dr Augusto Donizete Braghini. Um Advogado admirável. Obrigada!
+        </p>
+        <div class="review-author">
+          <div class="review-avatar" aria-hidden="true">R</div>
+          <div>
+            <div class="review-name">Rosângela GM</div>
+            <div class="stars" aria-label="5 estrelas">
+              <span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span>
+            </div>
+            <div class="review-date">6 meses atrás · Google</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Review 4: Elisabeth Souza — Google -->
+      <article class="review-card" data-reveal>
+        <div class="quote-icon" aria-hidden="true">"</div>
+        <p class="review-text">
+          O Dr. Augusto foi muito atencioso, esclareceu minhas dúvidas, super prestativo, me senti muito bem assessorada nesse primeiro contato.
+        </p>
+        <div class="review-author">
+          <div class="review-avatar" aria-hidden="true">E</div>
+          <div>
+            <div class="review-name">Elisabeth Souza</div>
+            <div class="stars" aria-label="5 estrelas">
+              <span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span>
+            </div>
+            <div class="review-date">5 meses atrás · Google</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Review 5: Antonio Lima — Google -->
+      <article class="review-card" data-reveal data-reveal-delay="1">
+        <div class="quote-icon" aria-hidden="true">"</div>
+        <p class="review-text">
+          Fui muito bem atendido por toda equipe do escritório e tive todas minhas dúvidas sanadas. Parabéns a todos envolvidos.
+        </p>
+        <div class="review-author">
+          <div class="review-avatar" aria-hidden="true">A</div>
+          <div>
+            <div class="review-name">Antonio Lima</div>
+            <div class="stars" aria-label="5 estrelas">
+              <span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span>
+            </div>
+            <div class="review-date">4 meses atrás · Google</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Review 6: Ronaldo Moises — Google (mais recente) -->
+      <article class="review-card" data-reveal data-reveal-delay="2">
+        <div class="quote-icon" aria-hidden="true">"</div>
+        <p class="review-text">
+          O primeiro contato surpreende… muito esclarecido. Toda equipe está de parabéns.
+        </p>
+        <div class="review-author">
+          <div class="review-avatar" aria-hidden="true">R</div>
+          <div>
+            <div class="review-name">Ronaldo Moises</div>
+            <div class="stars" aria-label="5 estrelas">
+              <span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span>
+            </div>
+            <div class="review-date">2 semanas atrás · Google</div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- Link para todas as avaliações -->
+    <div style="text-align:center;margin-top:2.5rem;" data-reveal>
+      <a href="https://share.google/K7RK81LLf3rPiMkcC"
+         target="_blank" rel="noopener noreferrer"
+         style="font-size:0.85rem;color:var(--gold);letter-spacing:0.06em;text-decoration:underline;text-underline-offset:4px;opacity:0.8;transition:opacity 0.2s;"
+         onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.8'"
+         aria-label="Ver todas as 668 avaliações no Google">
+        Ver todas as 668 avaliações no Google →
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     FAQ
+     ============================================================ -->
+<section id="faq" class="section-pad" aria-label="Perguntas frequentes">
+  <div class="container">
+
+    <div class="section-head centered" data-reveal>
+      <div class="label">Dúvidas</div>
+      <h2>Perguntas frequentes</h2>
+      <p>Respostas objetivas para as principais dúvidas sobre Direito Previdenciário e nosso atendimento.</p>
+    </div>
+
+    <div class="faq-wrap" data-reveal>
+
+      <!-- FAQ 1 -->
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false" aria-controls="faq-a1">
+          <span class="faq-btn-text">Quais documentos preciso para a análise inicial?</span>
+          <div class="faq-icon" aria-hidden="true"></div>
+        </button>
+        <div class="faq-body" id="faq-a1" hidden>
+          <div class="faq-body-inner">
+            <p>Para a análise inicial geralmente solicitamos: CNIS atualizado (extrato disponível no app Meu INSS), CPF, RG, carteira de trabalho (física ou digital), e documentos relativos a eventuais atividades especiais ou períodos diferenciados de contribuição. O checklist detalhado é enviado após o primeiro contato, conforme o perfil de cada caso.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false" aria-controls="faq-a2">
+          <span class="faq-btn-text">Como saber se meu caso é administrativo ou judicial?</span>
+          <div class="faq-icon" aria-hidden="true"></div>
+        </button>
+        <div class="faq-body" id="faq-a2" hidden>
+          <div class="faq-body-inner">
+            <p>A definição da via mais adequada depende das particularidades de cada caso. Em geral, iniciamos pela via administrativa (requerimento junto ao INSS), que é mais ágil e menos onerosa. A via judicial é indicada quando há negativa indevida, necessidade de reconhecimento de tempo especial ou quando o pedido administrativo foi indeferido sem fundamento. Essa avaliação é realizada durante a análise técnica do seu caso.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false" aria-controls="faq-a3">
+          <span class="faq-btn-text">Quanto tempo pode levar o processo previdenciário?</span>
+          <div class="faq-icon" aria-hidden="true"></div>
+        </button>
+        <div class="faq-body" id="faq-a3" hidden>
+          <div class="faq-body-inner">
+            <p>O prazo varia conforme a complexidade e a via escolhida. Processos administrativos junto ao INSS têm prazo legal de 45 dias para análise, podendo se estender. Ações judiciais, dependendo da vara e do tipo de pedido, podem durar de alguns meses a alguns anos. O planejamento previdenciário, por ser consultivo, possui prazo mais curto. Fornecemos uma estimativa mais precisa após a análise individualizada.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 4 -->
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false" aria-controls="faq-a4">
+          <span class="faq-btn-text">Como funciona o Planejamento Previdenciário?</span>
+          <div class="faq-icon" aria-hidden="true"></div>
+        </button>
+        <div class="faq-body" id="faq-a4" hidden>
+          <div class="faq-body-inner">
+            <p>É um serviço consultivo que analisa todo o histórico contributivo e simula diferentes cenários de aposentadoria, considerando as regras de transição da Reforma da Previdência. O resultado é um relatório técnico personalizado com a regra mais vantajosa, o valor estimado do benefício em cada hipótese e a estratégia recomendada para maximizar sua aposentadoria.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 5 -->
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false" aria-controls="faq-a5">
+          <span class="faq-btn-text">Quando tenho direito à Aposentadoria Especial?</span>
+          <div class="faq-icon" aria-hidden="true"></div>
+        </button>
+        <div class="faq-body" id="faq-a5" hidden>
+          <div class="faq-body-inner">
+            <p>A Aposentadoria Especial é devida ao segurado que trabalhou durante 15, 20 ou 25 anos em condições de exposição a agentes nocivos à saúde (físicos, químicos, biológicos), conforme o grau de risco. A comprovação ocorre por meio do PPP (Perfil Profissiográfico Previdenciário) ou laudo técnico. A análise individualizada é essencial, pois cada caso tem particularidades que podem determinar o direito ao benefício.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 6 -->
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false" aria-controls="faq-a6">
+          <span class="faq-btn-text">Quando é possível pedir a revisão da aposentadoria?</span>
+          <div class="faq-icon" aria-hidden="true"></div>
+        </button>
+        <div class="faq-body" id="faq-a6" hidden>
+          <div class="faq-body-inner">
+            <p>A revisão é possível quando há indícios de que o cálculo do benefício foi realizado incorretamente — por períodos contributivos não considerados, salários subvalorizados ou aplicação equivocada de regras. O prazo decadencial para revisão administrativa é de 10 anos a partir da concessão. Uma análise técnica pode identificar se há fundamento para pedido de revisão no seu caso.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 7 -->
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false" aria-controls="faq-a7">
+          <span class="faq-btn-text">Vocês atendem remotamente? Em quais estados?</span>
+          <div class="faq-icon" aria-hidden="true"></div>
+        </button>
+        <div class="faq-body" id="faq-a7" hidden>
+          <div class="faq-body-inner">
+            <p>Sim. O atendimento é realizado de forma presencial em São Paulo e remotamente em todo o Brasil, com troca de documentos digital e reuniões por videoconferência. Na esfera judicial federal, a competência territorial depende de cada caso. Entre em contato para verificar a abrangência para sua situação específica.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 8 -->
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false" aria-controls="faq-a8">
+          <span class="faq-btn-text">O que é RPV e precatório? Como funciona o recebimento?</span>
+          <div class="faq-icon" aria-hidden="true"></div>
+        </button>
+        <div class="faq-body" id="faq-a8" hidden>
+          <div class="faq-body-inner">
+            <p>Em ações judiciais contra o INSS, os valores condenados são pagos via RPV (Requisição de Pequeno Valor) — para valores dentro do limite legal, pago em até 60 dias após o trânsito em julgado — ou por precatório, para valores acima desse limite, seguindo ordem cronológica no orçamento da União. Informamos o mecanismo aplicável após a análise do caso e acompanhamos até o efetivo recebimento.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     CONTATO / FINAL CTA
+     ============================================================ -->
+<section id="contato" class="section-pad" aria-label="Agende sua consulta">
+  <div class="container">
+    <div class="contato-content" data-reveal>
+
+      <div class="label" style="justify-content:center;">Contato</div>
+
+      <h2>Agende sua consulta</h2>
+
+      <div class="divider-gold" aria-hidden="true">
+        <div class="divider-diamond"></div>
+      </div>
+
+      <p>Planejamento e atuação técnica para proteger seu futuro previdenciário.<br>Fale conosco agora mesmo.</p>
+
+      <!-- EDIT: Link WhatsApp abaixo -->
+      <a href="https://wa.me/5511948450006?text=Ol%C3%A1%2C%20vim%20pela%20landing%20page%20e%20gostaria%20de%20uma%20avalia%C3%A7%C3%A3o%20do%20meu%20caso%20previdenci%C3%A1rio."
+         class="btn-wa btn-wa-lg"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Agendar consulta via WhatsApp — (11) 94845-0006">
+        <svg aria-hidden="true"><use href="#icon-wa"/></svg>
+        Agendar consulta no WhatsApp
+      </a>
+
+      <div class="contact-info-row">
+
+        <div class="contact-info-col">
+          <div class="ci-label">WhatsApp</div>
+          <!-- EDIT: Número WhatsApp -->
+          <div class="ci-val">
+            <a href="https://wa.me/5511948450006" target="_blank" rel="noopener">(11) 94845-0006</a>
+          </div>
+        </div>
+
+        <div class="contact-info-col">
+          <div class="ci-label">Telefone</div>
+          <!-- EDIT: Telefone fixo -->
+          <div class="ci-val">
+            <a href="tel:+551136811141">(11) 3681-1141</a>
+          </div>
+        </div>
+
+        <div class="contact-info-col">
+          <div class="ci-label">E-mail</div>
+          <!-- EDIT: E-mail -->
+          <div class="ci-val">
+            <a href="mailto:contato@btadv.com.br">contato@btadv.com.br</a>
+          </div>
+        </div>
+
+        <div class="contact-info-col">
+          <div class="ci-label">Horário</div>
+          <div class="ci-val" style="font-size:0.92rem;">Seg. a sex. das 8h30 às 17h30</div>
+        </div>
+
+        <div class="contact-info-col">
+          <div class="ci-label">Endereço</div>
+          <div class="ci-val" style="font-size:0.85rem;line-height:1.5;">
+            <a href="https://maps.google.com/?q=Av.+Hilário+Pereira+de+Souza,+406,+Osasco+SP"
+               target="_blank" rel="noopener">
+              Av. Hilário Pereira de Souza, 406<br>Centro — Osasco/SP
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer role="contentinfo">
+  <div class="container">
+    <div class="footer-inner">
+
+      <!-- EDIT: Razão social, se diferente -->
+      <div class="footer-firm">Braghini Torre Sociedade Individual de Advocacia</div>
+
+      <nav class="footer-nav" aria-label="Links do rodapé">
+        <a href="#hero">Início</a>
+        <a href="#areas">Serviços</a>
+        <a href="#planejamento">Planejamento</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contato">Contato</a>
+        <!-- EDIT: Adicionar link de Política de Privacidade quando disponível -->
+        <!-- <a href="/politica-de-privacidade">Política de Privacidade</a> -->
+      </nav>
+
+      <p class="footer-legal">
+        Conteúdo meramente informativo. Não constitui aconselhamento jurídico, consulta ou orientação individualizada.
+        Não há promessa de resultado. Cada caso é único e depende de análise técnica específica, conforme os arts. 34 e 39
+        do Código de Ética e Disciplina da OAB.
+      </p>
+
+      <p class="footer-legal">
+        Em conformidade com a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018). As informações fornecidas
+        serão utilizadas exclusivamente para fins de contato e análise jurídica do caso, não sendo compartilhadas com
+        terceiros sem autorização do titular.
+      </p>
+
+      <p class="footer-copy">
+        © <span id="footer-year"></span> Braghini Torre Advogados. Todos os direitos reservados. OAB/SP 322968.
+      </p>
+
+    </div>
+  </div>
+</footer>
+
+
+<!-- ============================================================
+     FLOATING WHATSAPP BUTTON (Mobile)
+     ============================================================ -->
+<!-- EDIT: Link WhatsApp abaixo -->
+<a href="https://wa.me/5511948450006?text=Ol%C3%A1%2C%20vim%20pela%20landing%20page%20e%20gostaria%20de%20uma%20avalia%C3%A7%C3%A3o%20do%20meu%20caso%20previdenci%C3%A1rio."
+   class="wa-float"
+   target="_blank" rel="noopener noreferrer"
+   aria-label="Agendar consulta via WhatsApp">
+  <span class="wa-float-pulse" aria-hidden="true"></span>
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <use href="#icon-wa"/>
+  </svg>
+</a>
+
+
+<!-- ============================================================
+     JAVASCRIPT
+     ============================================================ -->
+
+
+  <script src="js/main.js"></script>
+</body>
+</html>
